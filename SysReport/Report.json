@@ -1,0 +1,595 @@
+{
+    "Motherboard": {
+        "Name": "LENOVO 21CCS79F00",
+        "Chipset": "Alder Lake",
+        "Platform": "Laptop"
+    },
+    "BIOS": {
+        "Version": "N3AET88W (1.53 )",
+        "Release Date": "2025-11-18",
+        "System Type": "x64-based",
+        "Firmware Type": "UEFI",
+        "Secure Boot": "Enabled"
+    },
+    "CPU": {
+        "Manufacturer": "Intel",
+        "Processor Name": "12th Gen Intel(R) Core(TM) i7-1260P",
+        "Codename": "Alder Lake-P",
+        "Core Count": "12",
+        "CPU Count": "01",
+        "SIMD Features": "SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, AVX, AVX2"
+    },
+    "GPU": {
+        "Intel(R) Iris(R) Xe Graphics": {
+            "Manufacturer": "Intel",
+            "Codename": "Alder Lake-P",
+            "Device ID": "8086-46A6",
+            "Device Type": "Integrated GPU",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x2,0x0)",
+            "ACPI Path": "\\_SB.PC00.GFX0",
+            "Resizable BAR": "Disabled"
+        }
+    },
+    "Monitor": {
+        "DEFAULT_MONITOR": {
+            "Connector Type": "Uninitialized",
+            "Resolution": "0x0"
+        }
+    },
+    "Network": {
+        "Intel(R) Wi-Fi 6E AX211 160MHz": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-51F0",
+            "Subsystem ID": "00908086",
+            "PCI Path": "PciRoot(0x0)/Pci(0x14,0x3)",
+            "ACPI Path": "\\_SB.PC00.CNVW"
+        },
+        "5G Solution 5000": {
+            "Bus Type": "PCI",
+            "Device ID": "14C3-4D75",
+            "Subsystem ID": "35021CF8",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1c,0x0)/Pci(0x0,0x0)",
+            "ACPI Path": "\\_SB.PC00.RP01.PXSX"
+        }
+    },
+    "Sound": {
+        "Intel\u00ae Smart Sound Technology for Digital Microphones": {
+            "Bus Type": "INTELAUDIO",
+            "Device ID": "8086-AE20",
+            "Subsystem ID": "22E717AA",
+            "Audio Endpoints": [
+                "Microphone Array"
+            ],
+            "Controller Device ID": "8086-51C8"
+        },
+        "Realtek(R) Audio": {
+            "Bus Type": "INTELAUDIO",
+            "Device ID": "10EC-0287",
+            "Subsystem ID": "17AA22E7",
+            "Audio Endpoints": [
+                "Realtek HD Audio 2nd output",
+                "Speakers"
+            ],
+            "Controller Device ID": "8086-51C8"
+        },
+        "Intel\u00ae Smart Sound Technology for Bluetooth\u00ae Audio": {
+            "Bus Type": "INTELAUDIO",
+            "Device ID": "8086-AE30",
+            "Subsystem ID": "22E717AA",
+            "Controller Device ID": "8086-51C8"
+        }
+    },
+    "USB Controllers": {
+        "USB4(TM) Host Router (Microsoft)": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-463E",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0xd,0x2)",
+            "ACPI Path": "\\_SB.PC00.TDM0"
+        },
+        "USB4(TM) Host Router (Microsoft)_#1": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-466D",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0xd,0x3)",
+            "ACPI Path": "\\_SB.PC00.TDM1"
+        },
+        "Intel(R) USB 3.10 eXtensible Host Controller - 1.20 (Microsoft)": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-51ED",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x14,0x0)",
+            "ACPI Path": "\\_SB.PC00.XHCI"
+        },
+        "Intel(R) USB 3.20 eXtensible Host Controller - 1.20 (Microsoft)": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-461E",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0xd,0x0)",
+            "ACPI Path": "\\_SB.PC00.TXHC"
+        }
+    },
+    "Input": {
+        "HID-compliant touch pad": {
+            "Bus Type": "ACPI",
+            "Device": "ELAN067C",
+            "Device Type": "I2C HID Device"
+        },
+        "HID Keyboard Device": {
+            "Bus Type": "USB",
+            "Device": "INTC816"
+        },
+        "Standard PS/2 Keyboard": {
+            "Bus Type": "ACPI",
+            "Device": "LEN0071",
+            "Device Type": "PS/2"
+        },
+        "ELAN TrackPoint Device": {
+            "Bus Type": "ACPI",
+            "Device": "LEN0309",
+            "Device Type": "PS/2"
+        }
+    },
+    "Storage Controllers": {
+        "NV2 NVMe SSD SM2267XT (DRAM-less)": {
+            "Bus Type": "PCI",
+            "Device ID": "2646-5017",
+            "Subsystem ID": "50172646",
+            "PCI Path": "PciRoot(0x0)/Pci(0x6,0x0)/Pci(0x0,0x0)",
+            "ACPI Path": "\\_SB.PC00.PEG0.PEGP",
+            "Disk Drives": [
+                "KINGSTON SNV2S2000G"
+            ]
+        }
+    },
+    "Biometric": {
+        "Facial Recognition (Windows Hello) Software Device": {
+            "Bus Type": "ROOT",
+            "Device": "WINDOWSHELLOFACESOFTWAREDRIVER"
+        },
+        "Synaptics UWP WBDI": {
+            "Bus Type": "USB",
+            "Device ID": "06CB-00FC"
+        }
+    },
+    "Bluetooth": {
+        "Intel(R) Wireless Bluetooth(R)": {
+            "Bus Type": "USB",
+            "Device ID": "8087-0033"
+        }
+    },
+    "System Devices": {
+        "Intel(R) Innovation Platform Framework Generic Participant": {
+            "Bus Type": "ACPI",
+            "Device": "INTC1046",
+            "ACPI Path": "\\_SB.PC00.LPCB.EC__.SEN1"
+        },
+        "Intel(R) Innovation Platform Framework Generic Participant_#1": {
+            "Bus Type": "ACPI",
+            "Device": "INTC1046",
+            "ACPI Path": "\\_SB.PC00.LPCB.EC__.SEN2"
+        },
+        "Intel(R) Innovation Platform Framework Generic Participant_#2": {
+            "Bus Type": "ACPI",
+            "Device": "INTC1046",
+            "ACPI Path": "\\_SB.PC00.LPCB.EC__.SEN3"
+        },
+        "Intel(R) Innovation Platform Framework Generic Participant_#3": {
+            "Bus Type": "ACPI",
+            "Device": "INTC1046",
+            "ACPI Path": "\\_SB.PC00.LPCB.EC__.SEN5"
+        },
+        "Motherboard resources": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C02",
+            "ACPI Path": "\\_SB.PC00.LPCB.SIO_"
+        },
+        "Motherboard resources_#1": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C02",
+            "ACPI Path": "\\_SB.PC00.PDRC"
+        },
+        "Motherboard resources_#2": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C02",
+            "ACPI Path": "\\_SB.PC00.LPCB.LDRC"
+        },
+        "Motherboard resources_#3": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C02",
+            "ACPI Path": "\\_SB.URSC"
+        },
+        "Intel(R) SMBus - 51A3": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-51A3",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1f,0x4)",
+            "ACPI Path": "\\_SB.PC00.SBUS"
+        },
+        "Microsoft ACPI-Compliant Embedded Controller": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C09",
+            "ACPI Path": "\\_SB.PC00.LPCB.EC__"
+        },
+        "ACPI Fan": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C0B",
+            "ACPI Path": "\\_SB.FAN0"
+        },
+        "ACPI Processor Aggregator": {
+            "Bus Type": "ACPI",
+            "Device": "ACPI000C",
+            "ACPI Path": "\\_SB.PAGD"
+        },
+        "Programmable interrupt controller": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0000",
+            "ACPI Path": "\\_SB.PC00.LPCB.IPIC"
+        },
+        "Volume Manager": {
+            "Bus Type": "ROOT",
+            "Device": "VOLMGR"
+        },
+        "Mpow H17 Hands-Free AG": {
+            "Bus Type": "BTHENUM"
+        },
+        "Intel\u00ae Smart Sound Technology OED": {
+            "Bus Type": "INTELAUDIO",
+            "Device ID": "8086-0222",
+            "Subsystem ID": "22E717AA",
+            "ACPI Path": "\\_SB.PC00.HDAS.IDA_"
+        },
+        "Intel(R) Serial IO I2C Host Controller - 51C5": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-51C5",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x19,0x0)",
+            "ACPI Path": "\\_SB.PC00.I2C4"
+        },
+        "Intel(R) Serial IO GPIO Host Controller - INTC1055": {
+            "Bus Type": "ACPI",
+            "Device": "INTC1055",
+            "ACPI Path": "\\_SB.GPI0"
+        },
+        "Microsoft Hyper-V Virtual Machine Bus Provider": {
+            "Bus Type": "ROOT",
+            "Device": "VMBUS"
+        },
+        "Microsoft Basic Display Driver": {
+            "Bus Type": "ROOT",
+            "Device": "BASICDISPLAY"
+        },
+        "ACPI Thermal Zone": {
+            "Bus Type": "ACPI",
+            "Device": "THERMALZONE",
+            "ACPI Path": "\\_SB.THM0"
+        },
+        "ACPI Sleep Button": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C0E",
+            "ACPI Path": "\\_SB.SLPB"
+        },
+        "Microsoft Hypervisor Service": {
+            "Bus Type": "ROOT",
+            "Device": "HVSERVICE"
+        },
+        "System board": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C01",
+            "ACPI Path": "\\_SB.MEM_"
+        },
+        "Lenovo Smart Standby": {
+            "Bus Type": "ACPI",
+            "Device": "LEN0111",
+            "ACPI Path": "\\_SB.PC00.LPCB.EC__.LSSD"
+        },
+        "Microsoft Windows Management Interface for ACPI": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C14",
+            "ACPI Path": "\\_SB.WFDE"
+        },
+        "Microsoft Windows Management Interface for ACPI_#1": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C14",
+            "ACPI Path": "\\_SB.WMI1"
+        },
+        "Microsoft Windows Management Interface for ACPI_#2": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C14",
+            "ACPI Path": "\\_SB.WMI2"
+        },
+        "Microsoft Windows Management Interface for ACPI_#3": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C14",
+            "ACPI Path": "\\_SB.WMI3"
+        },
+        "Microsoft Windows Management Interface for ACPI_#4": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C14",
+            "ACPI Path": "\\_SB.WMI4"
+        },
+        "Microsoft Windows Management Interface for ACPI_#5": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C14",
+            "ACPI Path": "\\_SB.WMI5"
+        },
+        "Microsoft Windows Management Interface for ACPI_#6": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C14",
+            "ACPI Path": "\\_SB.WMI6"
+        },
+        "Microsoft Windows Management Interface for ACPI_#7": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C14",
+            "ACPI Path": "\\_SB.WMI7"
+        },
+        "Microsoft Hyper-V Virtualization Infrastructure Driver": {
+            "Bus Type": "ROOT",
+            "Device": "VID"
+        },
+        "High precision event timer": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0103",
+            "ACPI Path": "\\_SB.PC00.LPCB.HPET"
+        },
+        "Motherboard resources_#4": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C02",
+            "ACPI Path": "\\_SB.ICLK"
+        },
+        "Composite Bus Enumerator": {
+            "Bus Type": "ROOT",
+            "Device": "COMPOSITEBUS"
+        },
+        "Microsoft Virtual Drive Enumerator": {
+            "Bus Type": "ROOT",
+            "Device": "VDRVROOT"
+        },
+        "Intel(R) Innovation Platform Framework Processor Participant": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-461D",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x4,0x0)",
+            "ACPI Path": "\\_SB.PC00.TCPU"
+        },
+        "ACPI Lid": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C0D",
+            "ACPI Path": "\\_SB.LID_"
+        },
+        "Lenovo Fn and function keys": {
+            "Bus Type": "ACPI",
+            "Device": "LEN0130",
+            "ACPI Path": "\\_SB.PC00.LPCB.EC__.LHKF"
+        },
+        "Microsoft Hyper-V NT Kernel Integration VSP": {
+            "Bus Type": "ROOT",
+            "Device": "VKRNLINTVSP"
+        },
+        "N3Buds Hands-Free AG": {
+            "Bus Type": "BTHENUM"
+        },
+        "Lenovo Intelligent Thermal Solution": {
+            "Bus Type": "ACPI",
+            "Device": "LEN0100",
+            "ACPI Path": "\\_SB.PC00.LPCB.EC__.ITSD"
+        },
+        "5G Solution 5000 WWAN FW Flash Driver": {
+            "Bus Type": "ACPI",
+            "Device": "INTC1073",
+            "ACPI Path": "\\_SB.MFFD"
+        },
+        "UMBus Root Bus Enumerator": {
+            "Bus Type": "ROOT",
+            "Device": "UMBUS"
+        },
+        "Lenovo PM Device": {
+            "Bus Type": "ACPI",
+            "Device": "LEN0268",
+            "ACPI Path": "\\_SB.PC00.LPCB.EC__.HKEY"
+        },
+        "Charge Arbitration Driver": {
+            "Bus Type": "ROOT",
+            "Device": "CAD"
+        },
+        "Intel(R) Platform Monitoring Technology Driver": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-467D",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0xa,0x0)"
+        },
+        "Mexhi's Beats Studio Pro Hands-Free AG": {
+            "Bus Type": "BTHENUM"
+        },
+        "Intel(R) Innovation Platform Framework Extensible Framework": {
+            "Bus Type": "SWD",
+            "Device": "DRIVERENUM"
+        },
+        "System speaker": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0800",
+            "ACPI Path": "\\_SB.PC00.LPCB.SPKR"
+        },
+        "Microsoft Windows Management Interface for ACPI_#8": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C14",
+            "ACPI Path": "\\_SB.WFTE"
+        },
+        "PCI Express Root Complex": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0A08",
+            "ACPI Path": "\\_SB.PC00"
+        },
+        "Intel(R) PEG60 - 464D": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-464D",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x6,0x0)",
+            "ACPI Path": "\\_SB.PC00.PEG0"
+        },
+        "Microsoft Hyper-V PCI Server": {
+            "Bus Type": "ROOT",
+            "Device": "VPCIVSP"
+        },
+        "ACPI Power Button": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C0C",
+            "ACPI Path": "\\_SB.PWRB"
+        },
+        "Microsoft ACPI-Compliant System": {
+            "Bus Type": "ACPI_HAL",
+            "Device": "PNP0C08"
+        },
+        "Microsoft Basic Render Driver": {
+            "Bus Type": "ROOT",
+            "Device": "BASICRENDER"
+        },
+        "Intel(R) PCI Express Root Port #1 - 51B8": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-51B8",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1c,0x0)",
+            "ACPI Path": "\\_SB.PC00.RP01"
+        },
+        "Microsoft UEFI-Compliant System": {
+            "Bus Type": "ACPI_HAL",
+            "Device": "UEFI"
+        },
+        "System timer": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0100",
+            "ACPI Path": "\\_SB.PC00.LPCB.TIMR"
+        },
+        "Lenovo Intelligent Sensing": {
+            "Bus Type": "ACPI",
+            "Device": "LEN0112",
+            "ACPI Path": "\\_SB.PC00.LPCB.EC__.LISD"
+        },
+        "Intel(R) Shared SRAM - 51EF": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-51EF",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x14,0x2)"
+        },
+        "Intel(R) SPI (flash) Controller - 51A4": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-51A4",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1f,0x5)"
+        },
+        "ACPI Wake Alarm": {
+            "Bus Type": "ACPI",
+            "Device": "ACPI000E",
+            "ACPI Path": "\\_SB.AWAC"
+        },
+        "Intel(R) LPC Controller - 5182": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-5182",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1f,0x0)",
+            "ACPI Path": "\\_SB.PC00.LPCB"
+        },
+        "Intel(R) Power Engine Plug-in": {
+            "Bus Type": "ACPI",
+            "Device": "INT33A1",
+            "ACPI Path": "\\_SB.PEPD"
+        },
+        "VMware VMCI Host Device": {
+            "Bus Type": "ROOT",
+            "Device": "VMWVMCIHOSTDEV"
+        },
+        "Microsoft Hyper-V Virtual Disk Server": {
+            "Bus Type": "ROOT",
+            "Device": "STORVSP"
+        },
+        "Motherboard resources_#5": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C02",
+            "ACPI Path": "\\_SB.IOTR"
+        },
+        "Intel(R) Host Bridge/DRAM Registers - 4621": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-4621",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x0,0x0)",
+            "ACPI Path": "\\_SB.PC00.MC__"
+        },
+        "Intel(R) Innovation Platform Framework Manager": {
+            "Bus Type": "ACPI",
+            "Device": "INTC1041",
+            "ACPI Path": "\\_SB.IETM"
+        },
+        "Intel(R) Management Engine Interface #1": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-51E0",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x16,0x0)",
+            "ACPI Path": "\\_SB.PC00.HECI"
+        },
+        "Intel(R) GNA Scoring Accelerator module": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-464F",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x8,0x0)",
+            "ACPI Path": "\\_SB.PC00.GNA0"
+        },
+        "NDIS Virtual Network Adapter Enumerator": {
+            "Bus Type": "ROOT",
+            "Device": "NDISVIRTUALBUS"
+        },
+        "Lenovo Power and Battery": {
+            "Bus Type": "SWD",
+            "Device": "DRIVERENUM"
+        },
+        "Intel(R) Serial IO I2C Host Controller - 51E8": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-51E8",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x15,0x0)",
+            "ACPI Path": "\\_SB.PC00.I2C0"
+        },
+        "Motherboard resources_#6": {
+            "Bus Type": "ACPI",
+            "Device": "INTC1099",
+            "ACPI Path": "\\_SB.PC00.LPCB.CWDT"
+        },
+        "Microsoft System Management BIOS Driver": {
+            "Bus Type": "ROOT",
+            "Device": "MSSMBIOS"
+        },
+        "Plug and Play Software Device Enumerator": {
+            "Bus Type": "ROOT",
+            "Device": "SYSTEM"
+        },
+        "Intel\u00ae Smart Sound Technology Detection Verification": {
+            "Bus Type": "{DD8E82AE-334B-49A2-AEAE-AEB0FD5C40DD}",
+            "Device": "DETECTIONVERIFICATION"
+        },
+        "Remote Desktop Device Redirector Bus": {
+            "Bus Type": "ROOT",
+            "Device": "RDPBUS"
+        },
+        "Intel(R) TypeC PCIe - 462F": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-462F",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x7,0x2)",
+            "ACPI Path": "\\_SB.PC00.TRP2"
+        },
+        "Intel(R) TypeC PCIe - 466E": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-466E",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x7,0x0)",
+            "ACPI Path": "\\_SB.PC00.TRP0"
+        },
+        "Intel\u00ae Smart Sound Technology BUS": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-51C8",
+            "Subsystem ID": "22E717AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1f,0x3)",
+            "ACPI Path": "\\_SB.PC00.HDAS"
+        }
+    }
+}
